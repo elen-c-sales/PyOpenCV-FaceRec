@@ -58,6 +58,10 @@ python gui_app.py
 4.  **Treinamento**: Processa todas as imagens da pasta `dataset/` e treina o algoritmo LBPH. Ao final, o arquivo `trainer.yml` é atualizado.
 5.  **Reconhecimento**: Ativa a webcam e realiza a identificação dos rostos em tempo real, exibindo o nome do usuário e o nível de confiança da predição.
 
+
+https://github.com/user-attachments/assets/be42903c-6426-4690-abe0-d8418555756a
+
+
 ## Guia de Uso - Linha de Comando (CLI)
 
 A interface de linha de comando permite executar cada módulo individualmente através do orquestrador `main.py` ou chamando os scripts diretamente.
@@ -79,6 +83,10 @@ python main.py run
 2.  **Coleta (`coleta`)**: Solicita o nome do usuário (que deve existir no banco) e inicia a captura de 30 fotos.
 3.  **Treinamento (`treino`)**: Lê as imagens coletadas e gera o arquivo de modelo.
 4.  **Reconhecimento (`run`)**: Inicia a janela do OpenCV para reconhecimento facial. Pressione 'ESC' para sair.
+
+
+https://github.com/user-attachments/assets/a03d3882-5e80-44ea-ad88-c1a9bad9dfe6
+
 
 ## Observações Técnicas
 
