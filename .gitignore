@@ -1,0 +1,21 @@
+# Python defaults
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Project Specific Data (Local DB and Dataset)
+dataset/
+trainer.yml
+usuarios.json
+
+# VS Code
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
